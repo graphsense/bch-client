@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+### Fixed
+- build BCHN with `-DCLIENT_VERSION_IS_RELEASE=ON`, as the official release
+  builds do: without it the node reported "This is a pre-release test build"
+  and the version `vX.Y.Z-<commit>` although it is built from the release tag
+  (same code; BCHN's option is off by default)
+
 ## [26.10.0] - 2026-10-02
 ### Changed
 - Updated Bitcoin Cash client to 29.1.0 -> 29.2.0
