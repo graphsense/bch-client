@@ -3,7 +3,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [Unreleased]
+## [26.12.0] - 2026-12-22
+### Changed
+- rebuilt with the current Ubuntu 24.04 security updates (apt, glibc, shadow and
+  others); same Bitcoin Cash Node 29.2.0
 ### Fixed
 - build BCHN with `-DCLIENT_VERSION_IS_RELEASE=ON`, as the official release
   builds do: without it the node reported "This is a pre-release test build"

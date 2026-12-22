@@ -1,4 +1,4 @@
-RELEASE := 'v26.10.0'
+RELEASE := 'v26.12.0'
 
 all: build
 
